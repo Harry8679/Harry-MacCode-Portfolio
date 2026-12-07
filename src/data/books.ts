@@ -176,16 +176,16 @@ export const livres: Livre[] = [
     amazon: "https://www.amazon.fr/Maths-lIA-exercices-corrig%C3%A9s-m%C3%A9canisme/dp/B0HF81PZRD/ref=sr_1_27?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=10DE3YKUKA921&dib=eyJ2IjoiMSJ9.ebECbbWjCy-raza_bUC_Z_JZy6bipIWobCzZcJeY39NYiI6i1H69-ic2CBTa-bvc8evUkkS079Spi38a4AgI-Mq284xymyhs77maI144cs5VNLDXudQaRct_oBAnIaJSPm2Zqzz867ixEEa_lQ0ToLmtzEhrksx8hh0hBQpW1qwx2Pw--Jft3JpqPNVgUEtyoQvMBDIPLTiywY6p9yyCGFDFaN8CRmqRxs8SZjKWPU7CgQIvF7cNMVdXmLljuufw_go1ahChRNtK9AkzKWLtaXAVLV0p3U14ZvzSXxQLyoo.dEuS64BWdEwFjbX3rqfeVFjWLiaNOdpARSq2vmm_yLM&dib_tag=se&keywords=harry+maccode&qid=1796652624&sprefix=harry+maccode%2Caps%2C90&sr=8-27",
   },
   {
-    titre: "Dieu ne s'étudie pas, il se révèle",
+    titre: "Coder l'IA: Du neurone au Transformer, ligne par ligne : construire un modèle de zéro, sans jamais copier",
     domaine: "Intelligence-Artificielle",
     cover: "/covers/coder_une_ia.jpg",
-    amazon: "https://www.amazon.fr/dp/XXXXXXXXXX",
+    amazon: "https://www.amazon.fr/Coder-lIA-neurone-Transformer-construire/dp/B0HF8F48M5/ref=sr_1_1?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3H09JU1KTK1HA&dib=eyJ2IjoiMSJ9.KiBfZ78TfZt39O8UEI-nAMS7HQP57Ayy9bnO9SF8dmXh_YueUcww5EmGU-e5zN2pxEV_bJ7xtNj1B4GA14M4VtQvaS-fBNc32m1Kj-Fdn15i-NVzqqyRF8hZq-Gvnd4L3C81VwT2VBNa7wPvFsILxqQiZq9tmEF24asuufZ2GP6gbIKmPT5wBMx3pfGOd_oeuNq3USu1cNUi5Y0Dp3a2GENakL7xfr3-CHGpewM1myARdbO3F6D2jL8c-lXYVF5quNdWpXGXo481nSUmBef_Ax7RB-subK58V90clo0nf-A.idI44Ai6VnOuFxTLUNIWLgx4BsVxf51SGeBAMVlgrmE&dib_tag=se&keywords=coder+une+ia&qid=1796654537&sprefix=coder+une+ia%2Caps%2C91&sr=8-1",
   },
   {
-    titre: "La dîme sous la grâce",
+    titre: "IA en Production: Déployer, servir, surveiller : Docker, Kubernetes, coûts et incidents réels",
     domaine: "Intelligence-Artificielle",
-    cover: "/covers/dime.jpg",
-    amazon: "https://www.amazon.fr/dp/XXXXXXXXXX",
+    cover: "/covers/ia_en_prod.jpg",
+    amazon: "https://www.amazon.fr/IA-Production-surveiller-Kubernetes-incidents/dp/B0HF89HN3V/ref=sr_1_3?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=2KCWOLUKL57UO&dib=eyJ2IjoiMSJ9.uOu3fht7x8IbMmQICdjUEJYEKJiMTSdLk_2VTjY5Ki3GjHj071QN20LucGBJIEps.PMngCeMG9GTzHntLRs3oCEnRgHlXGwcVnEGc7SlONEM&dib_tag=se&keywords=harry+mccode+intelligence+artificielle&qid=1796654472&sprefix=harry+maccode+intelligence+artificielle%2Caps%2C83&sr=8-3",
   },
 
 

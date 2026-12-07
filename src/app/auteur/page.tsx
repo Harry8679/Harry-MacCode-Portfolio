@@ -21,20 +21,20 @@ export default function Page() {
             <div className="grid gap-5 md:grid-cols-2 lg:grid-cols-3">
               {items.map((l) => (
                 <article key={l.titre} className="glass card-hover flex flex-col rounded-2xl p-6">
-  {l.cover && (
-    <img src={l.cover} alt={l.titre} className="mb-4 aspect-[3/4] w-full rounded-xl object-cover" />
-  )}
-  <h3 className="font-semibold leading-snug">{l.titre}</h3>
-  <div className="mt-auto pt-6 text-sm">
-    {l.amazon ? (
-      <a href={l.amazon} target="_blank" rel="noopener noreferrer" className="text-cyan-300 hover:underline">
-        Voir sur Amazon →
-      </a>
-    ) : (
-      <span className="text-white/40">Lien Amazon à venir</span>
-    )}
-  </div>
-</article>
+                  {l.cover && (
+                    <img src={l.cover} alt={l.titre} className="mb-4 aspect-[3/4] w-full rounded-xl object-cover" />
+                  )}
+                  <h3 className="font-semibold leading-snug">{l.titre}</h3>
+                  <div className="mt-auto pt-6 text-sm">
+                    {l.amazon ? (
+                      <a href={l.amazon} target="_blank" rel="noopener noreferrer" className="text-cyan-300 hover:underline">
+                        Voir sur Amazon →
+                      </a>
+                    ) : (
+                      <span className="text-white/40">Lien Amazon à venir</span>
+                    )}
+                  </div>
+                </article>
               ))}
             </div>
           </section>

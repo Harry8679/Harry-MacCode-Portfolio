@@ -133,16 +133,16 @@ export const livres: Livre[] = [
     amazon: "https://www.amazon.fr/case-code-Apprendre-terminale-exercices/dp/B0HL9NS99W/ref=sr_1_2?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1MYPB3NW713TE&dib=eyJ2IjoiMSJ9.YN26VTZr6MRUwmnsaud5QZH-YDsioBRA1bXePP2QzLLGjHj071QN20LucGBJIEps.vlmWcIHGD-3HzW6o4SOofD7QlTkgsoRBcrNo2Zq04jI&dib_tag=se&keywords=harry+maccode+excel&qid=1796651538&sprefix=harry+maccode+excel%2Caps%2C85&sr=8-2",
   },
   {
-    titre: "Python Vivant — initiation pour débutants",
+    titre: "Data Vivant: De Python au Data Analyst : construis EmploiVivant, ton portfolio déployé en 6 mois — Pandas, SQL, dbt, scikit-learn, Docker, Streamlit",
     domaine: "Informatique",
-    cover: "/covers/info_python_debutant.jpg",
-    amazon: "https://www.amazon.fr/Apprendre-Python-partant-z%C3%A9ro-reconversion/dp/B0HJZ9ZJMS/ref=sr_1_4?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3N2E2SI1EW10A&dib=eyJ2IjoiMSJ9.gcb6mhx4Gt7UF9s445WpWYRw6ZEmYMRung7qWBbgFPXOBT1x1kOYouyteY4NzZDbxUNdqi-MnguqdVtH-hqQ43xqooW_vL3uOO8O8oWrmnRMdwAi1O-ZAZC5ZOpkVgSRqZpJgTssKa1eg8zFgmT6UmUyPITksxEVIWfArz7OCUkYi3h8gjCnBGJsxtI_AeJqaDj3h2XNMX-HzkXsKLOeS7PkghRzoRuTeWsS6ukRwkC5EVwKJI1GAJecj41N3oWItktPF1zumWDBx-pieaaZMIA9-7OpOTDGf8ur3faIDio.wIp-rAWq2n9JN_pzQz2K6bCmFT28Rnm1r6u-KKCl3w8&dib_tag=se&keywords=harry+maccode+informatique&qid=1796650185&sprefix=harry+maccode+informatique%2Caps%2C77&sr=8-4",
+    cover: "/covers/info_data_python.jpg",
+    amazon: "https://www.amazon.fr/Data-Vivant-construis-EmploiVivant-scikit-learn/dp/B0HD7KT6R6/ref=sr_1_17?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3N2E2SI1EW10A&dib=eyJ2IjoiMSJ9.gcb6mhx4Gt7UF9s445WpWYRw6ZEmYMRung7qWBbgFPXOBT1x1kOYouyteY4NzZDbxUNdqi-MnguqdVtH-hqQ43xqooW_vL3uOO8O8oWrmnRMdwAi1O-ZAZC5ZOpkVgSRqZpJgTssKa1eg8zFgmT6UmUyPITksxEVIWfArz7OCUkYi3h8gjCnBGJsxtI_AeJqaDj3h2XNMX-HzkXsKLOeS7PkghRzoRuTeWsS6ukRwkC5EVwKJI1GAJecj41N3oWItktPF1zumWDBx-pieaaZMIA9-7OpOTDGf8ur3faIDio.wIp-rAWq2n9JN_pzQz2K6bCmFT28Rnm1r6u-KKCl3w8&dib_tag=se&keywords=harry+maccode+informatique&qid=1796650185&sprefix=harry+maccode+informatique%2Caps%2C77&sr=8-17",
   },
   {
-    titre: "PyMath Vivant: Les mathématiques du collège avec Python — De la 6e à la préparation du Brevet (Tome 1)",
+    titre: "Node Vivant — Sous le Capot: Tome 1 : Les Origines et le Cœur — V8, libuv, event loop et modules expliqués par la mesure",
     domaine: "Informatique",
-    cover: "/covers/info_python_3eme.jpg",
-    amazon: "https://www.amazon.fr/PyMath-Vivant-math%C3%A9matiques-coll%C3%A8ge-pr%C3%A9paration/dp/B0HKNRYR1N/ref=sr_1_8?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3N2E2SI1EW10A&dib=eyJ2IjoiMSJ9.gcb6mhx4Gt7UF9s445WpWYRw6ZEmYMRung7qWBbgFPXOBT1x1kOYouyteY4NzZDbxUNdqi-MnguqdVtH-hqQ43xqooW_vL3uOO8O8oWrmnRMdwAi1O-ZAZC5ZOpkVgSRqZpJgTssKa1eg8zFgmT6UmUyPITksxEVIWfArz7OCUkYi3h8gjCnBGJsxtI_AeJqaDj3h2XNMX-HzkXsKLOeS7PkghRzoRuTeWsS6ukRwkC5EVwKJI1GAJecj41N3oWItktPF1zumWDBx-pieaaZMIA9-7OpOTDGf8ur3faIDio.wIp-rAWq2n9JN_pzQz2K6bCmFT28Rnm1r6u-KKCl3w8&dib_tag=se&keywords=harry+maccode+informatique&qid=1796650185&sprefix=harry+maccode+informatique%2Caps%2C77&sr=8-8",
+    cover: "/covers/info_node_sous_le_capot.jpg",
+    amazon: "https://www.amazon.fr/Node-Vivant-Origines-modules-expliqu%C3%A9s/dp/B0HG4V24LB/ref=sr_1_19?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3N2E2SI1EW10A&dib=eyJ2IjoiMSJ9.gcb6mhx4Gt7UF9s445WpWYRw6ZEmYMRung7qWBbgFPXOBT1x1kOYouyteY4NzZDbxUNdqi-MnguqdVtH-hqQ43xqooW_vL3uOO8O8oWrmnRMdwAi1O-ZAZC5ZOpkVgSRqZpJgTssKa1eg8zFgmT6UmUyPITksxEVIWfArz7OCUkYi3h8gjCnBGJsxtI_AeJqaDj3h2XNMX-HzkXsKLOeS7PkghRzoRuTeWsS6ukRwkC5EVwKJI1GAJecj41N3oWItktPF1zumWDBx-pieaaZMIA9-7OpOTDGf8ur3faIDio.wIp-rAWq2n9JN_pzQz2K6bCmFT28Rnm1r6u-KKCl3w8&dib_tag=se&keywords=harry+maccode+informatique&qid=1796650185&sprefix=harry+maccode+informatique%2Caps%2C77&sr=8-19",
   },
   {
     titre: "De la case au code: Apprendre Excel et le code VBA, du CM2 à la terminale — méthode VAK, exercices et corrigés",

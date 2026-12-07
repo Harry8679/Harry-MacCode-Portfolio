@@ -34,7 +34,7 @@ export const livres: Livre[] = [
   {
     titre: "Mathématiques Vivantes – Terminale Édition Excellence: 38 chapitres de cours développés, exemples guidés et 25 exercices corrigés par chapitre",
     domaine: "Mathématiques",
-    cover: "/covers/maths_analyse_terminale.jpg",
+    cover: "/covers/maths_terminale_excellence.jpg",
     amazon: "https://www.amazon.fr/Math%C3%A9matiques-Vivantes-Terminale-Excellence-d%C3%A9velopp%C3%A9s/dp/B0HQDMQWPD/ref=sr_1_12?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=PSP7OVEGHUV8&dib=eyJ2IjoiMSJ9.ebECbbWjCy-raza_bUC_Z5-n0uSogip6jB0JEpUpbeXkeG7trz1zb4spF8E9w3UNpYuh8hnToFVIpCfisRfmsmADRQ_dmzT8KG6-H6pzzzpTb516RS1dA3GV3e7U9XnnnPTBEtGPazsrqh7P_dEYzT-1UE-AbYciCSwLCRcIUYWmcINMroZ_9rG7S9F3j_zkown3uTzs2TWTRTjzgOdBmFj7aprdgHElIyDN5t538aR93Y6fiHp8c6hLdeXvNh1ICx1CWkXw9msRd3FHqkOgJw6V8EvX8PHwffYqAwp1678.bbhmD3ws-bOvrxbpjLvszdNzAdPzTiiU7W4c2nAoaY8&dib_tag=se&keywords=harry+maccode&qid=1796642675&sprefix=harry+maccode%2Caps%2C96&sr=8-12",
   },
   {

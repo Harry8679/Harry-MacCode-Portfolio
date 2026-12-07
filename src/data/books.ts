@@ -117,8 +117,8 @@ export const livres: Livre[] = [
   {
     titre: "Python Vivant — initiation pour débutants",
     domaine: "Informatique",
-    cover: "/covers/python-vivant.jpg",
-    amazon: "https://www.amazon.fr/dp/XXXXXXXXXX",
+    cover: "/covers/info_python_debutant.jpg",
+    amazon: "https://www.amazon.fr/Apprendre-Python-partant-z%C3%A9ro-reconversion/dp/B0HJZ9ZJMS/ref=sr_1_4?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3N2E2SI1EW10A&dib=eyJ2IjoiMSJ9.gcb6mhx4Gt7UF9s445WpWYRw6ZEmYMRung7qWBbgFPXOBT1x1kOYouyteY4NzZDbxUNdqi-MnguqdVtH-hqQ43xqooW_vL3uOO8O8oWrmnRMdwAi1O-ZAZC5ZOpkVgSRqZpJgTssKa1eg8zFgmT6UmUyPITksxEVIWfArz7OCUkYi3h8gjCnBGJsxtI_AeJqaDj3h2XNMX-HzkXsKLOeS7PkghRzoRuTeWsS6ukRwkC5EVwKJI1GAJecj41N3oWItktPF1zumWDBx-pieaaZMIA9-7OpOTDGf8ur3faIDio.wIp-rAWq2n9JN_pzQz2K6bCmFT28Rnm1r6u-KKCl3w8&dib_tag=se&keywords=harry+maccode+informatique&qid=1796650185&sprefix=harry+maccode+informatique%2Caps%2C77&sr=8-4",
   },
   {
     titre: "Algorithmique Vivante — pseudo-code et Python",

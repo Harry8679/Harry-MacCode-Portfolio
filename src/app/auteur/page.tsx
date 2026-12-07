@@ -22,7 +22,7 @@ export default function Page() {
               {items.map((l) => (
                 <article key={l.titre} className="glass card-hover flex flex-col rounded-2xl p-6">
                   {l.cover && (
-                    <img src={l.cover} alt={l.titre} className="mb-4 aspect-[3/4] w-full rounded-xl object-cover" />
+                    <img src={l.cover} alt={l.titre} className="mb-4 aspect-3/4 w-full rounded-xl object-cover" />
                   )}
                   <h3 className="font-semibold leading-snug">{l.titre}</h3>
                   <div className="mt-auto pt-6 text-sm">

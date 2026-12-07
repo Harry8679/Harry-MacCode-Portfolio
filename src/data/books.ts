@@ -2,8 +2,7 @@ export const domaines = [
   "Mathématiques",
   "Physique-chimie",
   "Informatique",
-  "Théologie",
-  "Intelligence Artificielle",
+  "Intelligence-Artificielle",
   "Autres",
 ] as const;
 
@@ -154,30 +153,41 @@ export const livres: Livre[] = [
   // Intelligence Artificielle
   {
     titre: "Dieu ne s'étudie pas, il se révèle",
-    domaine: "Théologie",
+    domaine: "Intelligence-Artificielle",
     cover: "/covers/dieu-se-revele.jpg",
     amazon: "https://www.amazon.fr/dp/XXXXXXXXXX",
   },
   {
     titre: "La dîme sous la grâce",
-    domaine: "Théologie",
+    domaine: "Intelligence-Artificielle",
+    cover: "/covers/dime.jpg",
+    amazon: "https://www.amazon.fr/dp/XXXXXXXXXX",
+  },
+  {
+    titre: "Dieu ne s'étudie pas, il se révèle",
+    domaine: "Intelligence-Artificielle",
+    cover: "/covers/dieu-se-revele.jpg",
+    amazon: "https://www.amazon.fr/dp/XXXXXXXXXX",
+  },
+  {
+    titre: "La dîme sous la grâce",
+    domaine: "Intelligence-Artificielle",
+    cover: "/covers/dime.jpg",
+    amazon: "https://www.amazon.fr/dp/XXXXXXXXXX",
+  },
+  {
+    titre: "Dieu ne s'étudie pas, il se révèle",
+    domaine: "Intelligence-Artificielle",
+    cover: "/covers/dieu-se-revele.jpg",
+    amazon: "https://www.amazon.fr/dp/XXXXXXXXXX",
+  },
+  {
+    titre: "La dîme sous la grâce",
+    domaine: "Intelligence-Artificielle",
     cover: "/covers/dime.jpg",
     amazon: "https://www.amazon.fr/dp/XXXXXXXXXX",
   },
 
-  // Théologie
-  {
-    titre: "Dieu ne s'étudie pas, il se révèle",
-    domaine: "Théologie",
-    cover: "/covers/dieu-se-revele.jpg",
-    amazon: "https://www.amazon.fr/dp/XXXXXXXXXX",
-  },
-  {
-    titre: "La dîme sous la grâce",
-    domaine: "Théologie",
-    cover: "/covers/dime.jpg",
-    amazon: "https://www.amazon.fr/dp/XXXXXXXXXX",
-  },
 
   // Autres
   {

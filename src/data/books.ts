@@ -3,6 +3,7 @@ export const domaines = [
   "Physique-chimie",
   "Informatique",
   "Théologie",
+  "Intelligence Artificielle",
   "Autres",
 ] as const;
 
@@ -19,10 +20,10 @@ export type Livre = {
 export const livres: Livre[] = [
   // Mathématiques
   {
-    titre: "Mathématiques Vivantes CM1 Excellence",
+    titre: "Maths Vivantes: Le Tout-en-Un 6e à Terminale : cours, méthode V-A-K et 430 exercices corrigés (Brevet, épreuve anticipée, Bac)",
     domaine: "Mathématiques",
-    cover: "/covers/maths-cm1.jpg",
-    amazon: "https://www.amazon.fr/dp/XXXXXXXXXX",
+    cover: "/covers/maths_base.jpg",
+    amazon: "https://www.amazon.fr/Maths-Vivantes-Tout-en-Terminale-exercices/dp/B0H9YWLP37/ref=sr_1_6?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1SAMVDDX4OBO3&dib=eyJ2IjoiMSJ9.XqAysJaDm_102y4TcZmL_9fkItKhJ0x6LbsFtEvEZGIg-re497SJqxKZzjlluuAryAVGrsyITVvn_p6klCw-eNPGG0EpdChLSbwAKbob04DsGkNf-O7ctKVMHlLoAXCYm9CUdFnye6TD7GSJ5NRI7v3OFI-LzcYciqUCuIkYJjjCe9sLvYnem8o4Fe8RZBkd4qZ_pMyXQPq-TOuy_fDPHeQanX0xN6imWNX7uUrzode6k81XsX6EA7qHYfFNJ695Ik20GBkgKqI4qQDTi5t40qbHaBAK9fpDAurx4B307sE.xrdma6sn9gwuOrYuXkjrXrK3taViwFh_PPXddvgk-mY&dib_tag=se&keywords=Harry+maccode+maths&qid=1796641141&sprefix=harry+maccode+maths%2Caps%2C490&sr=8-6",
   },
   {
     titre: "Mathématiques Vivantes CM2 Excellence",
@@ -86,6 +87,20 @@ export const livres: Livre[] = [
     titre: "Agents Vivants — agents IA en TypeScript",
     domaine: "Informatique",
     cover: "/covers/agents-vivants.jpg",
+    amazon: "https://www.amazon.fr/dp/XXXXXXXXXX",
+  },
+
+  // Intelligence Artificielle
+  {
+    titre: "Dieu ne s'étudie pas, il se révèle",
+    domaine: "Théologie",
+    cover: "/covers/dieu-se-revele.jpg",
+    amazon: "https://www.amazon.fr/dp/XXXXXXXXXX",
+  },
+  {
+    titre: "La dîme sous la grâce",
+    domaine: "Théologie",
+    cover: "/covers/dime.jpg",
     amazon: "https://www.amazon.fr/dp/XXXXXXXXXX",
   },
 

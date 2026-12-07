@@ -5,34 +5,42 @@ export type Etape = {
   detail?: string;
 };
 
-// TODO: compléter les dates, intitulés exacts et spécialités
+// Remplace les textes entre crochets [ ] et les "À compléter" par tes informations.
 export const parcoursAcademique: Etape[] = [
   {
-    periode: "Dates à compléter",
+    periode: "[Années à compléter]",
     titre: "Classes préparatoires MPSI / MP",
-    lieu: "Lycée à compléter",
+    lieu: "Lycée National Léon M'BA, Libreville (Gabon)",
     detail: "Mathématiques, physique et sciences de l'ingénieur.",
   },
   {
-    periode: "Dates à compléter",
-    titre: "Diplôme d'ingénieur",
+    periode: "[Années à compléter]",
+    titre: "Ingénieur Télécom",
     lieu: "ISEP",
-    detail: "Spécialité à compléter.",
+    detail: "Spécialité : communications sans fil et traitement du signal.",
   },
   {
-    periode: "Dates à compléter",
-    titre: "Formation d'ingénieur",
+    periode: "[Années à compléter]",
+    titre: "Mastère spécialisé Télécom, Statistiques, Probabilités",
     lieu: "Télécom ParisTech",
-    detail: "Diplôme et spécialité à compléter.",
+    detail: "[Vérifier l'intitulé officiel du mastère]",
   },
 ];
 
+// Pour chaque expérience : periode = "2016 – 2020" (ou "2016 – aujourd'hui"),
+// titre = ton intitulé de poste, lieu = nom de l'entreprise, detail = une phrase sur tes missions et technos.
 export const parcoursPro: Etape[] = [
   {
-    periode: "Depuis environ 10 ans",
+    periode: "[Date début] – [Date fin ou aujourd'hui]",
     titre: "Développeur full-stack Senior",
-    lieu: "Entreprise(s) à compléter",
-    detail: "Node.js, React, React Native, TypeScript, Symfony, Tailwind CSS.",
+    lieu: "[Nom de l'entreprise 1]",
+    detail: "[Missions et technologies utilisées]",
+  },
+  {
+    periode: "[Date début] – [Date fin]",
+    titre: "[Intitulé du poste précédent]",
+    lieu: "[Nom de l'entreprise 2]",
+    detail: "[Missions et technologies utilisées]",
   },
   {
     periode: "En cours",

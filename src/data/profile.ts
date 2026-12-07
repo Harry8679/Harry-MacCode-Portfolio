@@ -7,11 +7,11 @@ export const profile = {
   accroche:
     "Je conçois des applications web et mobiles, j'enseigne les mathématiques, la physique, la chimie et l'informatique, et j'écris des livres pour apprendre autrement.",
   localisation: "Région parisienne",
-  email: "contact@votre-domaine.fr", // TODO
-  telephone: "+33 6 00 00 00 00", // TODO
-  siteUrl: "https://votre-domaine.fr", // TODO: l'URL réelle une fois en ligne
-  linkedin: "", // TODO: laisser vide pour masquer
-  github: "", // TODO: laisser vide pour masquer
+  email: "contact@ebangmezui.fr",
+  telephone: "+33 6 25 96 64 88",
+  siteUrl: "https://ebangmezui.fr",
+  linkedin: "https://www.linkedin.com/in/ebang-harry-8a4773b5",
+  github: "https://github.com/Harry8679",
 
   stats: [
     { valeur: "10+", label: "ans d'expérience dev" },

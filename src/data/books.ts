@@ -191,15 +191,39 @@ export const livres: Livre[] = [
 
   // Autres
   {
-    titre: "Gabon Vivant — Le Roman d'une Terre",
+    titre: "Comprendre la cybersécurité: Sans connaissances préalables : menaces, bases techniques, métiers et cadre légal en France",
     domaine: "Autres",
-    cover: "/covers/gabon-vivant.jpg",
-    amazon: "https://www.amazon.fr/dp/XXXXXXXXXX",
+    cover: "/covers/autre_cyber.jpg",
+    amazon: "https://www.amazon.fr/Comprendre-cybers%C3%A9curit%C3%A9-connaissances-pr%C3%A9alables-techniques/dp/B0HS2P4CPT/ref=sr_1_3?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1P9MTP3V9T3HC&dib=eyJ2IjoiMSJ9.ebECbbWjCy-raza_bUC_Z_JZy6bipIWobCzZcJeY39NYiI6i1H69-ic2CBTa-bvcKoQLGGWMZiB2uIXAEitQBC1C-Bgy5i1YEtIywqXRnKy_QGSQUiEnzgIREA3lcUAcPYPJ283p45XH-k2K-C_Fu_Ko1xeOpbO1VY9ysUnjFNSx58_o-13wEJ0zCHxK73D5pwKWKNRn4LzjhJU_EhcJlXYrf3Iy2x-dA95_3UXw_8ORDxNY_pKMyO9LCIEAeMXe-pPicQ0gsYf55yRy58URRN5Ho3zrDjAIE0Oxp53lY-E.26YOF_7wMQjqgUf93R89doipXi-QHbAl8vVPlpqCYl0&dib_tag=se&keywords=harry+maccode&qid=1796654812&sprefix=harry+maccode%2Caps%2C87&sr=8-3",
   },
   {
-    titre: "La Bourse de zéro",
+    titre: "Cryptographie: De l’histoire aux algorithmes modernes",
     domaine: "Autres",
-    cover: "/covers/bourse-de-zero.jpg",
-    amazon: "https://www.amazon.fr/dp/XXXXXXXXXX",
+    cover: "/covers/autre_crypto.jpg",
+    amazon: "https://www.amazon.fr/Cryptographie-lhistoire-aux-algorithmes-modernes/dp/B0HRKP8HPW/ref=sr_1_4?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1P9MTP3V9T3HC&dib=eyJ2IjoiMSJ9.ebECbbWjCy-raza_bUC_Z_JZy6bipIWobCzZcJeY39NYiI6i1H69-ic2CBTa-bvcKoQLGGWMZiB2uIXAEitQBC1C-Bgy5i1YEtIywqXRnKy_QGSQUiEnzgIREA3lcUAcPYPJ283p45XH-k2K-C_Fu_Ko1xeOpbO1VY9ysUnjFNSx58_o-13wEJ0zCHxK73D5pwKWKNRn4LzjhJU_EhcJlXYrf3Iy2x-dA95_3UXw_8ORDxNY_pKMyO9LCIEAeMXe-pPicQ0gsYf55yRy58URRN5Ho3zrDjAIE0Oxp53lY-E.26YOF_7wMQjqgUf93R89doipXi-QHbAl8vVPlpqCYl0&dib_tag=se&keywords=harry+maccode&qid=1796654812&sprefix=harry+maccode%2Caps%2C87&sr=8-4",
+  },
+  {
+    titre: "La Bourse de zéro: Des origines au fonctionnement, pour comprendre avant de décider",
+    domaine: "Autres",
+    cover: "/covers/autre_la_bourse.jpg",
+    amazon: "https://www.amazon.fr/Bourse-z%C3%A9ro-origines-fonctionnement-comprendre/dp/B0HT2K32HH/ref=sr_1_5?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1P9MTP3V9T3HC&dib=eyJ2IjoiMSJ9.ebECbbWjCy-raza_bUC_Z5-n0uSogip6jB0JEpUpbeWp4VYEz-UAPFWBa7-h4hKrKoQLGGWMZiB2uIXAEitQBC1C-Bgy5i1YEtIywqXRnKzbfujKrZ_OM11rzeq6w1AJDF4CGSEUp4kfu5xtI0SZD_Ko1xeOpbO1VY9ysUnjFNSx58_o-13wEJ0zCHxK73D5pwKWKNRn4LzjhJU_EhcJlXYrf3Iy2x-dA95_3UXw_8ORDxNY_pKMyO9LCIEAeMXe-pPicQ0gsYf55yRy58URRN5Ho3zrDjAIE0Oxp53lY-E.WKwdE64FwTMiBuAZqOph0TVFl-t5idQBpJvygXW7R1k&dib_tag=se&keywords=harry+maccode&qid=1796655230&sprefix=harry+maccode%2Caps%2C87&sr=8-5",
+  },
+  {
+    titre: "Gabon Vivant: Le Roman d'une Terre",
+    domaine: "Autres",
+    cover: "/covers/autre_gabon.jpg",
+    amazon: "https://www.amazon.fr/Gabon-Vivant-Roman-dune-Terre/dp/B0HBXGYYVF/ref=sr_1_44?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1P9MTP3V9T3HC&dib=eyJ2IjoiMSJ9.ebECbbWjCy-raza_bUC_Z5-n0uSogip6jB0JEpUpbeWp4VYEz-UAPFWBa7-h4hKrKoQLGGWMZiB2uIXAEitQBC1C-Bgy5i1YEtIywqXRnKzbfujKrZ_OM11rzeq6w1AJDF4CGSEUp4kfu5xtI0SZD_Ko1xeOpbO1VY9ysUnjFNSx58_o-13wEJ0zCHxK73D5pwKWKNRn4LzjhJU_EhcJlXYrf3Iy2x-dA95_3UXw_8ORDxNY_pKMyO9LCIEAeMXe-pPicQ0gsYf55yRy58URRN5Ho3zrDjAIE0Oxp53lY-E.WKwdE64FwTMiBuAZqOph0TVFl-t5idQBpJvygXW7R1k&dib_tag=se&keywords=harry+maccode&qid=1796655230&sprefix=harry+maccode%2Caps%2C87&sr=8-44",
+  },
+  {
+    titre: "Les Héros du Gabon: De la résistance aux stades : 149 destins gabonais racontés aux écoliers",
+    domaine: "Autres",
+    cover: "/covers/autre_heros_du_gabon.jpg",
+    amazon: "https://www.amazon.fr/H%C3%A9ros-Gabon-r%C3%A9sistance-gabonais-racont%C3%A9s/dp/B0HDYNF7RL/ref=sr_1_48?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1P9MTP3V9T3HC&dib=eyJ2IjoiMSJ9.ebECbbWjCy-raza_bUC_Z5-n0uSogip6jB0JEpUpbeWp4VYEz-UAPFWBa7-h4hKrKoQLGGWMZiB2uIXAEitQBC1C-Bgy5i1YEtIywqXRnKzbfujKrZ_OM11rzeq6w1AJDF4CGSEUp4kfu5xtI0SZD_Ko1xeOpbO1VY9ysUnjFNSx58_o-13wEJ0zCHxK73D5pwKWKNRn4LzjhJU_EhcJlXYrf3Iy2x-dA95_3UXw_8ORDxNY_pKMyO9LCIEAeMXe-pPicQ0gsYf55yRy58URRN5Ho3zrDjAIE0Oxp53lY-E.WKwdE64FwTMiBuAZqOph0TVFl-t5idQBpJvygXW7R1k&dib_tag=se&keywords=harry+maccode&qid=1796655230&sprefix=harry+maccode%2Caps%2C87&sr=8-48",
+  },
+  {
+    titre: "Réveille-toi, Afrique: Un ingénieur gabonais face au réel",
+    domaine: "Autres",
+    cover: "/covers/autre_reveille_toi_afrique.jpg",
+    amazon: "https://www.amazon.fr/R%C3%A9veille-toi-Afrique-ing%C3%A9nieur-gabonais-face/dp/B0H9DN5HVN/ref=sr_1_1?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=2R1836RMMCST1&dib=eyJ2IjoiMSJ9.boVlAvD4rMOo--GqsO902O8CDVCg2bkTp0XHNyopyY1VnJiC6qDaYfLkZbzsznieA1oCt1MuOQZJt348jKo78GP7UlpOGmNjC0gbculbuXlX4LkMtepMoVlftXGBqpegfwX2n0u2wrdh_WAiejY1_o-yM7V2TGu_RmAalLWDyDoHY9yStoP4hFBGK_wo7dj4GJf6_elCpl8VzLJc-JnoKc0ZQuOerCndPBrQ625VVO4.gwwM0sKdCbjcWltD63TADBlMfeS3w_eo5Au7UteOCAg&dib_tag=se&keywords=reveille+toi+afrique&qid=1796655655&sprefix=reveille+toi+afrique%2Caps%2C101&sr=8-1",
   },
 ];

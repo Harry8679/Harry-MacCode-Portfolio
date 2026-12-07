@@ -50,10 +50,28 @@ export const livres: Livre[] = [
     amazon: "https://www.amazon.fr/Math%C3%A9matiques-Terminale-G%C3%A9om%C3%A9trie-exercices-Ing%C3%A9nieurs/dp/B0HHT17B5F/ref=sr_1_16?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=PSP7OVEGHUV8&dib=eyJ2IjoiMSJ9.ebECbbWjCy-raza_bUC_Z5-n0uSogip6jB0JEpUpbeXkeG7trz1zb4spF8E9w3UNpYuh8hnToFVIpCfisRfmsmADRQ_dmzT8KG6-H6pzzzpTb516RS1dA3GV3e7U9XnnnPTBEtGPazsrqh7P_dEYzT-1UE-AbYciCSwLCRcIUYWmcINMroZ_9rG7S9F3j_zkown3uTzs2TWTRTjzgOdBmFj7aprdgHElIyDN5t538aR93Y6fiHp8c6hLdeXvNh1ICx1CWkXw9msRd3FHqkOgJw6V8EvX8PHwffYqAwp1678.bbhmD3ws-bOvrxbpjLvszdNzAdPzTiiU7W4c2nAoaY8&dib_tag=se&keywords=harry+maccode&qid=1796642675&sprefix=harry+maccode%2Caps%2C96&sr=8-16",
   },
   {
-    titre: "Le Grand Livre des Défis Mathématiques",
+    titre: "Maths 3e - Mathématiques Vivantes: Tome 2 : Activités géométriques - Programmes France et Gabon, 400 exercices tous corrigés",
     domaine: "Mathématiques",
-    cover: "/covers/defis-maths.jpg",
-    amazon: "https://www.amazon.fr/dp/XXXXXXXXXX",
+    cover: "/covers/maths_3eme.jpg",
+    amazon: "https://www.amazon.fr/Maths-Math%C3%A9matiques-Activit%C3%A9s-g%C3%A9om%C3%A9triques-Programmes/dp/B0HFLDHJ2J/ref=sr_1_48?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dib=eyJ2IjoiMSJ9.ebECbbWjCy-raza_bUC_Z_JZy6bipIWobCzZcJeY39PV0yc6EyRC36RrGggpaSZx-4etz1akuaG6YdFX92CbiHAaeZ_XbH2O_Ff_ViOTzKIS4Pua4OzFN5wazqjxeyHzkdGy6T0_HoQssZ6CfBNkKLmtzEhrksx8hh0hBQpW1qwx2Pw--Jft3JpqPNVgUEtyZ3KPu8VRP48cYsx-acmgd93juWBn_WaOKuvMqAg1oZV93Y6fiHp8c6hLdeXvNh1ICx1CWkXw9msRd3FHqkOgJ_4yN6XHZj3DGQ33Fcvu4L8.32ntRhBG5MWqgVBWPUWQhVU2Zw5ED57xnZvZLgudqkc&dib_tag=se&keywords=harry+maccode&qid=1796644178&sr=8-48",
+  },
+  {
+    titre: "Calcul Vivant Junior - Tome 3: Fractions, décimaux, mesures et proportionnalité - Méthode VAK, exercices corrigés pour l'entrée en 6e (10-12 ans)",
+    domaine: "Mathématiques",
+    cover: "/covers/maths_tome3_cm2.jpg",
+    amazon: "https://www.amazon.fr/Calcul-Vivant-Junior-Fractions-proportionnalit%C3%A9/dp/B0H9SQZZJ2/ref=sr_1_46?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dib=eyJ2IjoiMSJ9.ebECbbWjCy-raza_bUC_Z_JZy6bipIWobCzZcJeY39PV0yc6EyRC36RrGggpaSZx-4etz1akuaG6YdFX92CbiHAaeZ_XbH2O_Ff_ViOTzKIS4Pua4OzFN5wazqjxeyHzkdGy6T0_HoQssZ6CfBNkKLmtzEhrksx8hh0hBQpW1qwx2Pw--Jft3JpqPNVgUEtyZ3KPu8VRP48cYsx-acmgd93juWBn_WaOKuvMqAg1oZV93Y6fiHp8c6hLdeXvNh1ICx1CWkXw9msRd3FHqkOgJ_4yN6XHZj3DGQ33Fcvu4L8.32ntRhBG5MWqgVBWPUWQhVU2Zw5ED57xnZvZLgudqkc&dib_tag=se&keywords=harry+maccode&qid=1796644178&sr=8-46",
+  },
+  {
+    titre: "Le Grand Livre des Défis Mathématiques: 97 problèmes d'élite corrigés — olympiades, Putnam, concours",
+    domaine: "Mathématiques",
+    cover: "/covers/maths_defis.jpg",
+    amazon: "https://www.amazon.fr/Grand-Livre-D%C3%A9fis-Math%C3%A9matiques-olympiades/dp/B0HKHS9FQR/ref=sr_1_28?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dib=eyJ2IjoiMSJ9.ebECbbWjCy-raza_bUC_Z5-n0uSogip6jB0JEpUpbeXkeG7trz1zb4spF8E9w3UNpYuh8hnToFVIpCfisRfmsgkv5MJ3qHx8dk60nv0mLsW0EfPn5_cLL8gjm1gV_szQDF4CGSEUp4kfu5xtI0SZD5mJK0D1XnMexY2YC0BqqEKFniUeMsWLryjF9GDp9XBkZ3KPu8VRP48cYsx-acmgdwu8ol3qN2rPLDxc5_Wkh9q43RV_gQTzkAyEstclGJh_CnEHw1a9eDubucwOtfp0ZA4vRFrmTuJsluBTjx0q8xQ.hcRqp488v3JjM7YmLYpvubeiSEjb5TX-yswae3565jk&dib_tag=se&keywords=harry+maccode&qid=1796645882&sr=8-28",
+  },
+  {
+    titre: "Probabilités, dénombrements et statistiques Vivants: Comprendre les dénombrements, les probabilités et les statistiques, de zéro jusqu'à l'épreuve du lycée",
+    domaine: "Mathématiques",
+    cover: "/covers/maths_probabilites_stats_denombrement.jpg",
+    amazon: "https://www.amazon.fr/Probabilit%C3%A9s-d%C3%A9nombrements-statistiques-Vivants-probabilit%C3%A9s/dp/B0HTQ5FQW2/ref=sr_1_7?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dib=eyJ2IjoiMSJ9.ebECbbWjCy-raza_bUC_Z5-n0uSogip6jB0JEpUpbeXkeG7trz1zb4spF8E9w3UNpYuh8hnToFVIpCfisRfmsgkv5MJ3qHx8dk60nv0mLsW0EfPn5_cLL8gjm1gV_szQDF4CGSEUp4kfu5xtI0SZD5mJK0D1XnMexY2YC0BqqEKFniUeMsWLryjF9GDp9XBkZ3KPu8VRP48cYsx-acmgdwu8ol3qN2rPLDxc5_Wkh9q43RV_gQTzkAyEstclGJh_CnEHw1a9eDubucwOtfp0ZA4vRFrmTuJsluBTjx0q8xQ.hcRqp488v3JjM7YmLYpvubeiSEjb5TX-yswae3565jk&dib_tag=se&keywords=harry+maccode&qid=1796645882&sr=8-7",
   },
 
   // Physique-chimie

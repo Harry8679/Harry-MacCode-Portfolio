@@ -1,6 +1,6 @@
 // ⚠️ Toutes les données personnelles sont ici. Cherche "TODO" et remplace.
 export const profile = {
-  prenom: "Harry", // Nom court (logo, menu)
+  prenom: "Harry MacCode", // Nom court (logo, menu)
   nomComplet: "Ariel Rudolph Harry EBANG MEZUI ME MVE", // TODO: vérifier l'affichage souhaité
   pseudoAuteur: "Harry MacCode",
   titre: "Ingénieur · Développeur · Formateur · Auteur",

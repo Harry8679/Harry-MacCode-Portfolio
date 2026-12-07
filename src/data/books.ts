@@ -47,7 +47,7 @@ export const livres: Livre[] = [
     titre: "Mathématiques Terminale - Tome 2 : Algèbre et Géométrie: Du Bac aux Grandes Écoles - Cours, 380 exercices corrigés, 30 problèmes niveau concours, 4 annales (Gabon, Cameroun) - Édition Ingénieurs",
     domaine: "Mathématiques",
     cover: "/covers/maths_analyse_terminale.jpg",
-    amazon: "https://www.amazon.fr/dp/XXXXXXXXXX",
+    amazon: "https://www.amazon.fr/Math%C3%A9matiques-Terminale-G%C3%A9om%C3%A9trie-exercices-Ing%C3%A9nieurs/dp/B0HHT17B5F/ref=sr_1_16?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=PSP7OVEGHUV8&dib=eyJ2IjoiMSJ9.ebECbbWjCy-raza_bUC_Z5-n0uSogip6jB0JEpUpbeXkeG7trz1zb4spF8E9w3UNpYuh8hnToFVIpCfisRfmsmADRQ_dmzT8KG6-H6pzzzpTb516RS1dA3GV3e7U9XnnnPTBEtGPazsrqh7P_dEYzT-1UE-AbYciCSwLCRcIUYWmcINMroZ_9rG7S9F3j_zkown3uTzs2TWTRTjzgOdBmFj7aprdgHElIyDN5t538aR93Y6fiHp8c6hLdeXvNh1ICx1CWkXw9msRd3FHqkOgJw6V8EvX8PHwffYqAwp1678.bbhmD3ws-bOvrxbpjLvszdNzAdPzTiiU7W4c2nAoaY8&dib_tag=se&keywords=harry+maccode&qid=1796642675&sprefix=harry+maccode%2Caps%2C96&sr=8-16",
   },
   {
     titre: "Le Grand Livre des Défis Mathématiques",

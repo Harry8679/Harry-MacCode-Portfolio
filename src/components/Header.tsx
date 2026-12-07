@@ -8,6 +8,7 @@ const liens = [
   { href: "/formateur", label: "Formateur" },
   { href: "/auteur", label: "Auteur" },
   { href: "/entreprises", label: "Entreprises" },
+  { href: "/cv", label: "CV" },
   { href: "/contact", label: "Contact" },
 ];
 

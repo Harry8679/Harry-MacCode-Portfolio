@@ -178,7 +178,7 @@ export const livres: Livre[] = [
   {
     titre: "Dieu ne s'étudie pas, il se révèle",
     domaine: "Intelligence-Artificielle",
-    cover: "/covers/dieu-se-revele.jpg",
+    cover: "/covers/coder_une_ia.jpg",
     amazon: "https://www.amazon.fr/dp/XXXXXXXXXX",
   },
   {

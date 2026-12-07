@@ -152,28 +152,28 @@ export const livres: Livre[] = [
 
   // Intelligence Artificielle
   {
-    titre: "Dieu ne s'étudie pas, il se révèle",
+    titre: "Comprendre l’intelligence artificielle: Sans maths : comment fonctionnent les LLM, les embeddings, le RAG et les agents",
     domaine: "Intelligence-Artificielle",
-    cover: "/covers/dieu-se-revele.jpg",
-    amazon: "https://www.amazon.fr/dp/XXXXXXXXXX",
+    cover: "/covers/ia_comprendre.jpg",
+    amazon: "https://www.amazon.fr/Comprendre-lintelligence-artificielle-fonctionnent-embeddings/dp/B0HRT1GY2W/ref=sr_1_1?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3N2E2SI1EW10A&dib=eyJ2IjoiMSJ9.gcb6mhx4Gt7UF9s445WpWYRw6ZEmYMRung7qWBbgFPXOBT1x1kOYouyteY4NzZDbxUNdqi-MnguqdVtH-hqQ43xqooW_vL3uOO8O8oWrmnRMdwAi1O-ZAZC5ZOpkVgSRqZpJgTssKa1eg8zFgmT6UmUyPITksxEVIWfArz7OCUkYi3h8gjCnBGJsxtI_AeJqaDj3h2XNMX-HzkXsKLOeS7PkghRzoRuTeWsS6ukRwkC5EVwKJI1GAJecj41N3oWItktPF1zumWDBx-pieaaZMIA9-7OpOTDGf8ur3faIDio.wIp-rAWq2n9JN_pzQz2K6bCmFT28Rnm1r6u-KKCl3w8&dib_tag=se&keywords=harry+maccode+informatique&qid=1796650185&sprefix=harry+maccode+informatique%2Caps%2C77&sr=8-1",
   },
   {
-    titre: "La dîme sous la grâce",
+    titre: "Agents Vivants: Comprendre, orchestrer et déployer des agents IA en TypeScript avec LangGraph.js",
     domaine: "Intelligence-Artificielle",
-    cover: "/covers/dime.jpg",
-    amazon: "https://www.amazon.fr/dp/XXXXXXXXXX",
+    cover: "/covers/ia_agents.jpg",
+    amazon: "https://www.amazon.fr/Agents-Vivants-Comprendre-orchestrer-LangGraph-js/dp/B0H9R5LGS7/ref=sr_1_5?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3N2E2SI1EW10A&dib=eyJ2IjoiMSJ9.gcb6mhx4Gt7UF9s445WpWYRw6ZEmYMRung7qWBbgFPXOBT1x1kOYouyteY4NzZDbxUNdqi-MnguqdVtH-hqQ43xqooW_vL3uOO8O8oWrmnRMdwAi1O-ZAZC5ZOpkVgSRqZpJgTssKa1eg8zFgmT6UmUyPITksxEVIWfArz7OCUkYi3h8gjCnBGJsxtI_AeJqaDj3h2XNMX-HzkXsKLOeS7PkghRzoRuTeWsS6ukRwkC5EVwKJI1GAJecj41N3oWItktPF1zumWDBx-pieaaZMIA9-7OpOTDGf8ur3faIDio.wIp-rAWq2n9JN_pzQz2K6bCmFT28Rnm1r6u-KKCl3w8&dib_tag=se&keywords=harry+maccode+informatique&qid=1796650185&sprefix=harry+maccode+informatique%2Caps%2C77&sr=8-5",
   },
   {
-    titre: "Dieu ne s'étudie pas, il se révèle",
+    titre: "IA, Machine Learning et Deep Learning: Comprendre avant de calculer : la carte complète du domaine et des mathématiques qu'il réclame",
     domaine: "Intelligence-Artificielle",
-    cover: "/covers/dieu-se-revele.jpg",
-    amazon: "https://www.amazon.fr/dp/XXXXXXXXXX",
+    cover: "/covers/ai_ml_dp.jpg",
+    amazon: "https://www.amazon.fr/Machine-Learning-Deep-Comprendre-math%C3%A9matiques/dp/B0HF7SCW1P/ref=sr_1_12?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3N2E2SI1EW10A&dib=eyJ2IjoiMSJ9.gcb6mhx4Gt7UF9s445WpWYRw6ZEmYMRung7qWBbgFPXOBT1x1kOYouyteY4NzZDbxUNdqi-MnguqdVtH-hqQ43xqooW_vL3uOO8O8oWrmnRMdwAi1O-ZAZC5ZOpkVgSRqZpJgTssKa1eg8zFgmT6UmUyPITksxEVIWfArz7OCUkYi3h8gjCnBGJsxtI_AeJqaDj3h2XNMX-HzkXsKLOeS7PkghRzoRuTeWsS6ukRwkC5EVwKJI1GAJecj41N3oWItktPF1zumWDBx-pieaaZMIA9-7OpOTDGf8ur3faIDio.wIp-rAWq2n9JN_pzQz2K6bCmFT28Rnm1r6u-KKCl3w8&dib_tag=se&keywords=harry+maccode+informatique&qid=1796650185&sprefix=harry+maccode+informatique%2Caps%2C77&sr=8-12",
   },
   {
-    titre: "La dîme sous la grâce",
+    titre: "Les Maths de l'IA: Cours, exercices et corrigés : du mécanisme vers la notion, l'ordre inverse du manuel",
     domaine: "Intelligence-Artificielle",
-    cover: "/covers/dime.jpg",
-    amazon: "https://www.amazon.fr/dp/XXXXXXXXXX",
+    cover: "/covers/ia_maths.jpg",
+    amazon: "https://www.amazon.fr/Maths-lIA-exercices-corrig%C3%A9s-m%C3%A9canisme/dp/B0HF81PZRD/ref=sr_1_27?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=10DE3YKUKA921&dib=eyJ2IjoiMSJ9.ebECbbWjCy-raza_bUC_Z_JZy6bipIWobCzZcJeY39NYiI6i1H69-ic2CBTa-bvc8evUkkS079Spi38a4AgI-Mq284xymyhs77maI144cs5VNLDXudQaRct_oBAnIaJSPm2Zqzz867ixEEa_lQ0ToLmtzEhrksx8hh0hBQpW1qwx2Pw--Jft3JpqPNVgUEtyoQvMBDIPLTiywY6p9yyCGFDFaN8CRmqRxs8SZjKWPU7CgQIvF7cNMVdXmLljuufw_go1ahChRNtK9AkzKWLtaXAVLV0p3U14ZvzSXxQLyoo.dEuS64BWdEwFjbX3rqfeVFjWLiaNOdpARSq2vmm_yLM&dib_tag=se&keywords=harry+maccode&qid=1796652624&sprefix=harry+maccode%2Caps%2C90&sr=8-27",
   },
   {
     titre: "Dieu ne s'étudie pas, il se révèle",

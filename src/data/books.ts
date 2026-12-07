@@ -74,12 +74,43 @@ export const livres: Livre[] = [
     amazon: "https://www.amazon.fr/Probabilit%C3%A9s-d%C3%A9nombrements-statistiques-Vivants-probabilit%C3%A9s/dp/B0HTQ5FQW2/ref=sr_1_7?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&dib=eyJ2IjoiMSJ9.ebECbbWjCy-raza_bUC_Z5-n0uSogip6jB0JEpUpbeXkeG7trz1zb4spF8E9w3UNpYuh8hnToFVIpCfisRfmsgkv5MJ3qHx8dk60nv0mLsW0EfPn5_cLL8gjm1gV_szQDF4CGSEUp4kfu5xtI0SZD5mJK0D1XnMexY2YC0BqqEKFniUeMsWLryjF9GDp9XBkZ3KPu8VRP48cYsx-acmgdwu8ol3qN2rPLDxc5_Wkh9q43RV_gQTzkAyEstclGJh_CnEHw1a9eDubucwOtfp0ZA4vRFrmTuJsluBTjx0q8xQ.hcRqp488v3JjM7YmLYpvubeiSEjb5TX-yswae3565jk&dib_tag=se&keywords=harry+maccode&qid=1796645882&sr=8-7",
   },
 
+
   // Physique-chimie
   {
-    titre: "Physique-chimie Première et Terminale",
+    titre: "Physique-Chimie Troisieme: Programme du Gabon - Cours, 133 exercices corriges et 2 sujets de BEPC",
     domaine: "Physique-chimie",
-    cover: "/covers/physique-chimie.jpg",
-    amazon: "https://www.amazon.fr/dp/XXXXXXXXXX",
+    cover: "/covers/pc_3eme.jpg",
+    amazon: "https://www.amazon.fr/Physique-Chimie-Troisieme-Programme-exercices-corriges/dp/B0HJ45K342/ref=sr_1_1?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1L5K0L1MQGIIR&dib=eyJ2IjoiMSJ9.0avXd4zCob2tFwxxr3qmnA.jz7MWctUaFb-T8FAS-0HP7UOsPv9ufPnc49SsGiAjTE&dib_tag=se&keywords=harry+mccode+physique+chimie&qid=1796648980&sprefix=harry+maccode+physique+chimie%2Caps%2C81&sr=8-1",
+  },
+  {
+    titre: "Physique Terminale spécialité: Tome 1 : cours complet et 132 exercices corrigés — préparation au bac",
+    domaine: "Physique-chimie",
+    cover: "/covers/physique_terminale.jpg",
+    amazon: "https://www.amazon.fr/Physique-Chimie-Troisieme-Programme-exercices-corriges/dp/B0HJ45K342/ref=sr_1_1?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1L5K0L1MQGIIR&dib=eyJ2IjoiMSJ9.0avXd4zCob2tFwxxr3qmnA.jz7MWctUaFb-T8FAS-0HP7UOsPv9ufPnc49SsGiAjTE&dib_tag=se&keywords=harry+mccode+physique+chimie&qid=1796648980&sprefix=harry+maccode+physique+chimie%2Caps%2C81&sr=8-1",
+  },
+  {
+    titre: "Chimie Terminale spécialité: Tome 2 : cours complet et 110 exercices corrigés — préparation au bac",
+    domaine: "Physique-chimie",
+    cover: "/covers/chimie_terminale.jpg",
+    amazon: "https://www.amazon.fr/Chimie-Terminale-sp%C3%A9cialit%C3%A9-exercices-pr%C3%A9paration/dp/B0HHZVM3BW/ref=sr_1_6?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3UQPM74DU3DG&dib=eyJ2IjoiMSJ9.Meo2npQ5KeCkNHxHrqMRymRTTUFj9dvQh-vFNeZrutzFofDIW2EULKMF9XzSeSXgx3ZeYZrnTCPNnKtWnRyrPmTX5eCBy_3DdDEQPt5o5DgBQB_1uxdPHOQGeFAUccFu9hBDsL2B5kRjbJeU3zs-wWZVoR8c4XC7RTeqSoaQP20LLgFIBvun5v0-z2JdW8CTgYj-BJqTsKqcDfBTitSkQA.EhKFAt5O4UQxluRVUFd_ts_Z1A34wJcs3g_suCtCOFg&dib_tag=se&keywords=harry+mccode+physique+chimie&qid=1796649124&sprefix=harry+maccode+physique+chimie%2Caps%2C72&sr=8-6",
+  },
+  {
+    titre: "Physique-Chimie Troisieme: Programme du Gabon - Cours, 133 exercices corriges et 2 sujets de BEPC",
+    domaine: "Physique-chimie",
+    cover: "/covers/pc_3eme.jpg",
+    amazon: "https://www.amazon.fr/Physique-Chimie-Troisieme-Programme-exercices-corriges/dp/B0HJ45K342/ref=sr_1_1?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1L5K0L1MQGIIR&dib=eyJ2IjoiMSJ9.0avXd4zCob2tFwxxr3qmnA.jz7MWctUaFb-T8FAS-0HP7UOsPv9ufPnc49SsGiAjTE&dib_tag=se&keywords=harry+mccode+physique+chimie&qid=1796648980&sprefix=harry+maccode+physique+chimie%2Caps%2C81&sr=8-1",
+  },
+  {
+    titre: "Physique-Chimie Troisieme: Programme du Gabon - Cours, 133 exercices corriges et 2 sujets de BEPC",
+    domaine: "Physique-chimie",
+    cover: "/covers/pc_3eme.jpg",
+    amazon: "https://www.amazon.fr/Physique-Chimie-Troisieme-Programme-exercices-corriges/dp/B0HJ45K342/ref=sr_1_1?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1L5K0L1MQGIIR&dib=eyJ2IjoiMSJ9.0avXd4zCob2tFwxxr3qmnA.jz7MWctUaFb-T8FAS-0HP7UOsPv9ufPnc49SsGiAjTE&dib_tag=se&keywords=harry+mccode+physique+chimie&qid=1796648980&sprefix=harry+maccode+physique+chimie%2Caps%2C81&sr=8-1",
+  },
+  {
+    titre: "Physique-Chimie Troisieme: Programme du Gabon - Cours, 133 exercices corriges et 2 sujets de BEPC",
+    domaine: "Physique-chimie",
+    cover: "/covers/pc_3eme.jpg",
+    amazon: "https://www.amazon.fr/Physique-Chimie-Troisieme-Programme-exercices-corriges/dp/B0HJ45K342/ref=sr_1_1?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1L5K0L1MQGIIR&dib=eyJ2IjoiMSJ9.0avXd4zCob2tFwxxr3qmnA.jz7MWctUaFb-T8FAS-0HP7UOsPv9ufPnc49SsGiAjTE&dib_tag=se&keywords=harry+mccode+physique+chimie&qid=1796648980&sprefix=harry+maccode+physique+chimie%2Caps%2C81&sr=8-1",
   },
 
   // Informatique

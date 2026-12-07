@@ -29,7 +29,7 @@ export const livres: Livre[] = [
     titre: "Apprendre les Maths Autrement : Remise à Niveau : Du Collège au Bac: De Zéro au Bac en Maths — 26 chapitres, 390 exercices corrigés",
     domaine: "Mathématiques",
     cover: "/covers/maths_remise_a_niveau.jpg",
-    amazon: "https://m.media-amazon.com/images/I/61acGhvsH2L._AC_AIweblab1378949,T3_FMavif_SF640,640_PQ60_.jpg?aicid=productui-image-1",
+    amazon: "https://www.amazon.fr/Apprendre-Maths-Autrement-chapitres-exercices/dp/B0GXB5MYN9/ref=sr_1_1?crid=15SDIUTCL3F11&dib=eyJ2IjoiMSJ9.uT6XtZCQTXzBQ641WWIiQUTjKKQeP22MN77mr0MrCE81OCO34ZcS_6Otegbilcuz-h_-LYzuPbc8goBprjeuG_aYgOnTUc387nPrwoQYSQ_oie9_EMF0Kgp4n5wLZySpppgtDDcyevXxROoAOKDWgD-8RRXfJLx1ZI9qxZvn1aYTT3v_H0ajxd-jRe2ih1WdiVvzRxOuLa5rfdEoQo7Ae5ScnzYQFQor5uk0SZ5SiK2cxk05zNRT0Ybn7eirjrOXy-aYMdPOrMDnqI6ol6lLmPOW4yuZJQnZPkOvJn38yPM.8SrkFPqDdECH-9P-TkJAcQI8JaTWRuhvzFVP5LVO5v4&dib_tag=se&keywords=remise+a+niveau+math%C3%A9matiques&qid=1796644014&sprefix=remise+a+niveau%2Caps%2C97&sr=8-1",
   },
   {
     titre: "Mathématiques Vivantes – Terminale Édition Excellence: 38 chapitres de cours développés, exemples guidés et 25 exercices corrigés par chapitre",

@@ -121,22 +121,34 @@ export const livres: Livre[] = [
     amazon: "https://www.amazon.fr/Apprendre-Python-partant-z%C3%A9ro-reconversion/dp/B0HJZ9ZJMS/ref=sr_1_4?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3N2E2SI1EW10A&dib=eyJ2IjoiMSJ9.gcb6mhx4Gt7UF9s445WpWYRw6ZEmYMRung7qWBbgFPXOBT1x1kOYouyteY4NzZDbxUNdqi-MnguqdVtH-hqQ43xqooW_vL3uOO8O8oWrmnRMdwAi1O-ZAZC5ZOpkVgSRqZpJgTssKa1eg8zFgmT6UmUyPITksxEVIWfArz7OCUkYi3h8gjCnBGJsxtI_AeJqaDj3h2XNMX-HzkXsKLOeS7PkghRzoRuTeWsS6ukRwkC5EVwKJI1GAJecj41N3oWItktPF1zumWDBx-pieaaZMIA9-7OpOTDGf8ur3faIDio.wIp-rAWq2n9JN_pzQz2K6bCmFT28Rnm1r6u-KKCl3w8&dib_tag=se&keywords=harry+maccode+informatique&qid=1796650185&sprefix=harry+maccode+informatique%2Caps%2C77&sr=8-4",
   },
   {
-    titre: "Algorithmique Vivante — pseudo-code et Python",
+    titre: "PyMath Vivant: Les mathématiques du collège avec Python — De la 6e à la préparation du Brevet (Tome 1)",
     domaine: "Informatique",
-    cover: "/covers/algorithmique.jpg",
-    amazon: "https://www.amazon.fr/dp/XXXXXXXXXX",
+    cover: "/covers/info_python_3eme.jpg",
+    amazon: "https://www.amazon.fr/PyMath-Vivant-math%C3%A9matiques-coll%C3%A8ge-pr%C3%A9paration/dp/B0HKNRYR1N/ref=sr_1_8?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3N2E2SI1EW10A&dib=eyJ2IjoiMSJ9.gcb6mhx4Gt7UF9s445WpWYRw6ZEmYMRung7qWBbgFPXOBT1x1kOYouyteY4NzZDbxUNdqi-MnguqdVtH-hqQ43xqooW_vL3uOO8O8oWrmnRMdwAi1O-ZAZC5ZOpkVgSRqZpJgTssKa1eg8zFgmT6UmUyPITksxEVIWfArz7OCUkYi3h8gjCnBGJsxtI_AeJqaDj3h2XNMX-HzkXsKLOeS7PkghRzoRuTeWsS6ukRwkC5EVwKJI1GAJecj41N3oWItktPF1zumWDBx-pieaaZMIA9-7OpOTDGf8ur3faIDio.wIp-rAWq2n9JN_pzQz2K6bCmFT28Rnm1r6u-KKCl3w8&dib_tag=se&keywords=harry+maccode+informatique&qid=1796650185&sprefix=harry+maccode+informatique%2Caps%2C77&sr=8-8",
   },
   {
-    titre: "De la case au code — Excel & VBA",
+    titre: "De la case au code: Apprendre Excel et le code VBA, du CM2 à la terminale — méthode VAK, exercices et corrigés",
     domaine: "Informatique",
-    cover: "/covers/excel-vba.jpg",
-    amazon: "https://www.amazon.fr/dp/XXXXXXXXXX",
+    cover: "/covers/info_excel_vba_kid.jpg",
+    amazon: "https://www.amazon.fr/case-code-Apprendre-terminale-exercices/dp/B0HL9NS99W/ref=sr_1_2?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1MYPB3NW713TE&dib=eyJ2IjoiMSJ9.YN26VTZr6MRUwmnsaud5QZH-YDsioBRA1bXePP2QzLLGjHj071QN20LucGBJIEps.vlmWcIHGD-3HzW6o4SOofD7QlTkgsoRBcrNo2Zq04jI&dib_tag=se&keywords=harry+maccode+excel&qid=1796651538&sprefix=harry+maccode+excel%2Caps%2C85&sr=8-2",
   },
   {
-    titre: "Agents Vivants — agents IA en TypeScript",
+    titre: "Python Vivant — initiation pour débutants",
     domaine: "Informatique",
-    cover: "/covers/agents-vivants.jpg",
-    amazon: "https://www.amazon.fr/dp/XXXXXXXXXX",
+    cover: "/covers/info_python_debutant.jpg",
+    amazon: "https://www.amazon.fr/Apprendre-Python-partant-z%C3%A9ro-reconversion/dp/B0HJZ9ZJMS/ref=sr_1_4?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3N2E2SI1EW10A&dib=eyJ2IjoiMSJ9.gcb6mhx4Gt7UF9s445WpWYRw6ZEmYMRung7qWBbgFPXOBT1x1kOYouyteY4NzZDbxUNdqi-MnguqdVtH-hqQ43xqooW_vL3uOO8O8oWrmnRMdwAi1O-ZAZC5ZOpkVgSRqZpJgTssKa1eg8zFgmT6UmUyPITksxEVIWfArz7OCUkYi3h8gjCnBGJsxtI_AeJqaDj3h2XNMX-HzkXsKLOeS7PkghRzoRuTeWsS6ukRwkC5EVwKJI1GAJecj41N3oWItktPF1zumWDBx-pieaaZMIA9-7OpOTDGf8ur3faIDio.wIp-rAWq2n9JN_pzQz2K6bCmFT28Rnm1r6u-KKCl3w8&dib_tag=se&keywords=harry+maccode+informatique&qid=1796650185&sprefix=harry+maccode+informatique%2Caps%2C77&sr=8-4",
+  },
+  {
+    titre: "PyMath Vivant: Les mathématiques du collège avec Python — De la 6e à la préparation du Brevet (Tome 1)",
+    domaine: "Informatique",
+    cover: "/covers/info_python_3eme.jpg",
+    amazon: "https://www.amazon.fr/PyMath-Vivant-math%C3%A9matiques-coll%C3%A8ge-pr%C3%A9paration/dp/B0HKNRYR1N/ref=sr_1_8?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3N2E2SI1EW10A&dib=eyJ2IjoiMSJ9.gcb6mhx4Gt7UF9s445WpWYRw6ZEmYMRung7qWBbgFPXOBT1x1kOYouyteY4NzZDbxUNdqi-MnguqdVtH-hqQ43xqooW_vL3uOO8O8oWrmnRMdwAi1O-ZAZC5ZOpkVgSRqZpJgTssKa1eg8zFgmT6UmUyPITksxEVIWfArz7OCUkYi3h8gjCnBGJsxtI_AeJqaDj3h2XNMX-HzkXsKLOeS7PkghRzoRuTeWsS6ukRwkC5EVwKJI1GAJecj41N3oWItktPF1zumWDBx-pieaaZMIA9-7OpOTDGf8ur3faIDio.wIp-rAWq2n9JN_pzQz2K6bCmFT28Rnm1r6u-KKCl3w8&dib_tag=se&keywords=harry+maccode+informatique&qid=1796650185&sprefix=harry+maccode+informatique%2Caps%2C77&sr=8-8",
+  },
+  {
+    titre: "De la case au code: Apprendre Excel et le code VBA, du CM2 à la terminale — méthode VAK, exercices et corrigés",
+    domaine: "Informatique",
+    cover: "/covers/info_excel_vba_kid.jpg",
+    amazon: "https://www.amazon.fr/case-code-Apprendre-terminale-exercices/dp/B0HL9NS99W/ref=sr_1_2?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1MYPB3NW713TE&dib=eyJ2IjoiMSJ9.YN26VTZr6MRUwmnsaud5QZH-YDsioBRA1bXePP2QzLLGjHj071QN20LucGBJIEps.vlmWcIHGD-3HzW6o4SOofD7QlTkgsoRBcrNo2Zq04jI&dib_tag=se&keywords=harry+maccode+excel&qid=1796651538&sprefix=harry+maccode+excel%2Caps%2C85&sr=8-2",
   },
 
   // Intelligence Artificielle

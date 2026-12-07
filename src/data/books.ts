@@ -95,22 +95,22 @@ export const livres: Livre[] = [
     amazon: "https://www.amazon.fr/Chimie-Terminale-sp%C3%A9cialit%C3%A9-exercices-pr%C3%A9paration/dp/B0HHZVM3BW/ref=sr_1_6?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3UQPM74DU3DG&dib=eyJ2IjoiMSJ9.Meo2npQ5KeCkNHxHrqMRymRTTUFj9dvQh-vFNeZrutzFofDIW2EULKMF9XzSeSXgx3ZeYZrnTCPNnKtWnRyrPmTX5eCBy_3DdDEQPt5o5DgBQB_1uxdPHOQGeFAUccFu9hBDsL2B5kRjbJeU3zs-wWZVoR8c4XC7RTeqSoaQP20LLgFIBvun5v0-z2JdW8CTgYj-BJqTsKqcDfBTitSkQA.EhKFAt5O4UQxluRVUFd_ts_Z1A34wJcs3g_suCtCOFg&dib_tag=se&keywords=harry+mccode+physique+chimie&qid=1796649124&sprefix=harry+maccode+physique+chimie%2Caps%2C72&sr=8-6",
   },
   {
-    titre: "Physique-Chimie Troisieme: Programme du Gabon - Cours, 133 exercices corriges et 2 sujets de BEPC",
+    titre: "Physique Terminale C et E: Programme du Gabon - Tome 1 : cours complet et 179 exercices corriges",
     domaine: "Physique-chimie",
-    cover: "/covers/pc_3eme.jpg",
-    amazon: "https://www.amazon.fr/Physique-Chimie-Troisieme-Programme-exercices-corriges/dp/B0HJ45K342/ref=sr_1_1?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1L5K0L1MQGIIR&dib=eyJ2IjoiMSJ9.0avXd4zCob2tFwxxr3qmnA.jz7MWctUaFb-T8FAS-0HP7UOsPv9ufPnc49SsGiAjTE&dib_tag=se&keywords=harry+mccode+physique+chimie&qid=1796648980&sprefix=harry+maccode+physique+chimie%2Caps%2C81&sr=8-1",
+    cover: "/covers/physique_c_e_terminale.jpg",
+    amazon: "https://www.amazon.fr/Physique-Terminale-Programme-exercices-corriges/dp/B0HJ32V8YQ/ref=sr_1_10?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3UQPM74DU3DG&dib=eyJ2IjoiMSJ9.Meo2npQ5KeCkNHxHrqMRymRTTUFj9dvQh-vFNeZrutzFofDIW2EULKMF9XzSeSXgx3ZeYZrnTCPNnKtWnRyrPmTX5eCBy_3DdDEQPt5o5DgBQB_1uxdPHOQGeFAUccFu9hBDsL2B5kRjbJeU3zs-wWZVoR8c4XC7RTeqSoaQP20LLgFIBvun5v0-z2JdW8CTgYj-BJqTsKqcDfBTitSkQA.EhKFAt5O4UQxluRVUFd_ts_Z1A34wJcs3g_suCtCOFg&dib_tag=se&keywords=harry+mccode+physique+chimie&qid=1796649124&sprefix=harry+maccode+physique+chimie%2Caps%2C72&sr=8-10",
   },
   {
-    titre: "Physique-Chimie Troisieme: Programme du Gabon - Cours, 133 exercices corriges et 2 sujets de BEPC",
+    titre: "Physique Terminale spécialité — 30 sujets type Bac corrigés: Annales progressives et entièrement corrigées · Préparation à l'épreuve du Baccalauréat",
     domaine: "Physique-chimie",
-    cover: "/covers/pc_3eme.jpg",
-    amazon: "https://www.amazon.fr/Physique-Chimie-Troisieme-Programme-exercices-corriges/dp/B0HJ45K342/ref=sr_1_1?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1L5K0L1MQGIIR&dib=eyJ2IjoiMSJ9.0avXd4zCob2tFwxxr3qmnA.jz7MWctUaFb-T8FAS-0HP7UOsPv9ufPnc49SsGiAjTE&dib_tag=se&keywords=harry+mccode+physique+chimie&qid=1796648980&sprefix=harry+maccode+physique+chimie%2Caps%2C81&sr=8-1",
+    cover: "/covers/pc_bac.jpg",
+    amazon: "https://www.amazon.fr/Physique-Terminale-sp%C3%A9cialit%C3%A9-progressives-Baccalaur%C3%A9at/dp/B0H5JP8HPQ/ref=sr_1_9?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3UQPM74DU3DG&dib=eyJ2IjoiMSJ9.Meo2npQ5KeCkNHxHrqMRymRTTUFj9dvQh-vFNeZrutzFofDIW2EULKMF9XzSeSXgx3ZeYZrnTCPNnKtWnRyrPmTX5eCBy_3DdDEQPt5o5DgBQB_1uxdPHOQGeFAUccFu9hBDsL2B5kRjbJeU3zs-wWZVoR8c4XC7RTeqSoaQP20LLgFIBvun5v0-z2JdW8CTgYj-BJqTsKqcDfBTitSkQA.EhKFAt5O4UQxluRVUFd_ts_Z1A34wJcs3g_suCtCOFg&dib_tag=se&keywords=harry+mccode+physique+chimie&qid=1796649124&sprefix=harry+maccode+physique+chimie%2Caps%2C72&sr=8-9",
   },
   {
-    titre: "Physique-Chimie Troisieme: Programme du Gabon - Cours, 133 exercices corriges et 2 sujets de BEPC",
+    titre: "Physique-Chimie 3e — Réussir le Brevet: Annales de Physique-Chimie 3e / sous-titre 30 sujets type Brevet corrigés pas à pas — Révision et entraînement au DNB",
     domaine: "Physique-chimie",
-    cover: "/covers/pc_3eme.jpg",
-    amazon: "https://www.amazon.fr/Physique-Chimie-Troisieme-Programme-exercices-corriges/dp/B0HJ45K342/ref=sr_1_1?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1L5K0L1MQGIIR&dib=eyJ2IjoiMSJ9.0avXd4zCob2tFwxxr3qmnA.jz7MWctUaFb-T8FAS-0HP7UOsPv9ufPnc49SsGiAjTE&dib_tag=se&keywords=harry+mccode+physique+chimie&qid=1796648980&sprefix=harry+maccode+physique+chimie%2Caps%2C81&sr=8-1",
+    cover: "/covers/pc_brevet.jpg",
+    amazon: "https://www.amazon.fr/Physique-Chimie-3e-sous-titre-corrig%C3%A9s-entra%C3%AEnement/dp/B0H5BR244Q/ref=sr_1_12?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3UQPM74DU3DG&dib=eyJ2IjoiMSJ9.Meo2npQ5KeCkNHxHrqMRymRTTUFj9dvQh-vFNeZrutzFofDIW2EULKMF9XzSeSXgx3ZeYZrnTCPNnKtWnRyrPmTX5eCBy_3DdDEQPt5o5DgBQB_1uxdPHOQGeFAUccFu9hBDsL2B5kRjbJeU3zs-wWZVoR8c4XC7RTeqSoaQP20LLgFIBvun5v0-z2JdW8CTgYj-BJqTsKqcDfBTitSkQA.EhKFAt5O4UQxluRVUFd_ts_Z1A34wJcs3g_suCtCOFg&dib_tag=se&keywords=harry+mccode+physique+chimie&qid=1796649124&sprefix=harry+maccode+physique+chimie%2Caps%2C72&sr=8-12",
   },
 
   // Informatique

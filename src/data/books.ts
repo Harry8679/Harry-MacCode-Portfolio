@@ -145,10 +145,10 @@ export const livres: Livre[] = [
     amazon: "https://www.amazon.fr/Node-Vivant-Origines-modules-expliqu%C3%A9s/dp/B0HG4V24LB/ref=sr_1_19?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=3N2E2SI1EW10A&dib=eyJ2IjoiMSJ9.gcb6mhx4Gt7UF9s445WpWYRw6ZEmYMRung7qWBbgFPXOBT1x1kOYouyteY4NzZDbxUNdqi-MnguqdVtH-hqQ43xqooW_vL3uOO8O8oWrmnRMdwAi1O-ZAZC5ZOpkVgSRqZpJgTssKa1eg8zFgmT6UmUyPITksxEVIWfArz7OCUkYi3h8gjCnBGJsxtI_AeJqaDj3h2XNMX-HzkXsKLOeS7PkghRzoRuTeWsS6ukRwkC5EVwKJI1GAJecj41N3oWItktPF1zumWDBx-pieaaZMIA9-7OpOTDGf8ur3faIDio.wIp-rAWq2n9JN_pzQz2K6bCmFT28Rnm1r6u-KKCl3w8&dib_tag=se&keywords=harry+maccode+informatique&qid=1796650185&sprefix=harry+maccode+informatique%2Caps%2C77&sr=8-19",
   },
   {
-    titre: "De la case au code: Apprendre Excel et le code VBA, du CM2 à la terminale — méthode VAK, exercices et corrigés",
+    titre: "Algorithmique Vivante: Pseudo-code et Python, de zéro au niveau avancé",
     domaine: "Informatique",
-    cover: "/covers/info_excel_vba_kid.jpg",
-    amazon: "https://www.amazon.fr/case-code-Apprendre-terminale-exercices/dp/B0HL9NS99W/ref=sr_1_2?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=1MYPB3NW713TE&dib=eyJ2IjoiMSJ9.YN26VTZr6MRUwmnsaud5QZH-YDsioBRA1bXePP2QzLLGjHj071QN20LucGBJIEps.vlmWcIHGD-3HzW6o4SOofD7QlTkgsoRBcrNo2Zq04jI&dib_tag=se&keywords=harry+maccode+excel&qid=1796651538&sprefix=harry+maccode+excel%2Caps%2C85&sr=8-2",
+    cover: "/covers/info_algo.jpg",
+    amazon: "https://www.amazon.fr/Algorithmique-Vivante-Pseudo-code-Python-niveau/dp/B0HSQ72QKB/ref=sr_1_2?__mk_fr_FR=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=10DE3YKUKA921&dib=eyJ2IjoiMSJ9.ebECbbWjCy-raza_bUC_Z_JZy6bipIWobCzZcJeY39NYiI6i1H69-ic2CBTa-bvc8evUkkS079Spi38a4AgI-Mq284xymyhs77maI144cs5VNLDXudQaRct_oBAnIaJSPm2Zqzz867ixEEa_lQ0ToLmtzEhrksx8hh0hBQpW1qwx2Pw--Jft3JpqPNVgUEtyoQvMBDIPLTiywY6p9yyCGFDFaN8CRmqRxs8SZjKWPU7CgQIvF7cNMVdXmLljuufw_go1ahChRNtK9AkzKWLtaXAVLV0p3U14ZvzSXxQLyoo.dEuS64BWdEwFjbX3rqfeVFjWLiaNOdpARSq2vmm_yLM&dib_tag=se&keywords=harry+maccode&qid=1796652624&sprefix=harry+maccode%2Caps%2C90&sr=8-2",
   },
 
   // Intelligence Artificielle

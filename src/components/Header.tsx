@@ -15,8 +15,9 @@ export default function Header() {
   return (
     <header className="fixed inset-x-0 top-4 z-50 mx-auto w-[min(96%,72rem)]">
       <nav className="glass flex items-center justify-between gap-4 rounded-2xl px-5 py-3">
-        <Link href="/" className="font-display text-lg font-bold text-gradient">
-          {profile.prenom}
+        <Link href="/" className="flex items-center gap-2">
+          <img src="/logo.svg" alt="Logo" className="h-9 w-9" />
+          <span className="font-display text-lg font-bold text-gradient">{profile.prenom}</span>
         </Link>
         <ul className="flex max-w-[60vw] gap-1 overflow-x-auto text-sm md:max-w-none">
           {liens.map((l) => (
